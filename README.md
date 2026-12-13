@@ -42,7 +42,7 @@ Scan QR code menggunakan Expo Go.
 
 ## Screenshot
 
-### Tampilan Awal
+### Tampilan Awal di android studio
 
 <img src="screenshots/awal.jpeg" width="250">
 

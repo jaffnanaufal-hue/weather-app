@@ -38,6 +38,11 @@ npm install
 npx expo start
 ```
 
+## Download APK
+
+[Unduh APK Aplikasi Cuaca](https://github.com/jaffnanaufal-hue/weather-app/releases/latest/download/cuaca.apk)
+
+Untuk Android. Jika diminta, izinkan instal dari sumber tidak dikenal.
 Scan QR code menggunakan Expo Go.
 
 ## Screenshot

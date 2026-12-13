@@ -45,4 +45,4 @@ Scan QR code menggunakan Expo Go.
 
 ### Tampilan Awal
 
-<img src="screenshots/awal.JPEG" width="250">
+<img src="screenshots/awal.jpeg" width="250">

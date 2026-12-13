@@ -47,3 +47,5 @@ Scan QR code menggunakan Expo Go.
 <img src="screenshots/awal.jpeg" width="250">
 
 ### Tampilan Apk di Hp nya
+
+<img src="screenshots/tampilan.jpeg" width="250">

@@ -3,8 +3,7 @@
 Aplikasi mobile untuk melihat cuaca terkini berdasarkan nama kota. Data diambil dari [Open-Meteo API](https://open-meteo.com) tanpa API key.
 
 **Nama:** Jaffna Naufal Safaraz  
-**NIM/NIS:** (isi di sini)  
-**Kelas:** (isi di sini)
+**NIM/NIS:** (41155050240003)  
 
 ## Teknologi
 

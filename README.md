@@ -1,1 +1,48 @@
-"# weather-app" 
+# Aplikasi Ramalan Cuaca
+
+Aplikasi mobile untuk melihat cuaca terkini berdasarkan nama kota. Data diambil dari [Open-Meteo API](https://open-meteo.com) tanpa API key.
+
+**Nama:** Jaffna Naufal Safaraz  
+**NIM/NIS:** (isi di sini)  
+**Kelas:** (isi di sini)
+
+## Teknologi
+
+- React Native dengan Expo
+- TypeScript
+- Open-Meteo Geocoding API dan Forecast API
+- @expo/vector-icons
+- react-native-safe-area-context
+
+## Fitur
+
+- Mencari cuaca berdasarkan nama kota (awal: Bandung)
+- Menampilkan suhu, kondisi cuaca, ikon, dan kecepatan angin
+- Indikator loading saat mengambil data
+- Pesan error jika kota tidak ditemukan atau tidak ada koneksi
+
+## Cara Kerja
+
+1. Nama kota dikirim ke Geocoding API untuk mendapatkan latitude dan longitude.
+2. Koordinat dikirim ke Forecast API untuk mendapatkan cuaca terkini.
+3. Kode cuaca (WMO) diubah menjadi teks dan ikon.
+
+## File Utama
+
+- `App.tsx` : tampilan aplikasi
+- `services/weatherApi.ts` : pengambilan data dari API
+
+## Cara Menjalankan
+
+```bash
+npm install
+npx expo start
+```
+
+Scan QR code menggunakan Expo Go.
+
+## Screenshot
+
+### Tampilan Awal
+
+<img src="screenshots/awal.JPEG" width="250">
